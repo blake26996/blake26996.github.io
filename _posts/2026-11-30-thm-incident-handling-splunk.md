@@ -1,8 +1,8 @@
 ---
 title: "THM: Incident Handling with Splunk"
 date: 2026-11-30 08:00:00 -0600
-categories: [Blue Team, TryHackMe]
-tags: [splunk, siem, incident-response, cyber-kill-chain, threat-intel, sysmon, suricata]
+categories: [Defensive]
+tags: [tryhackme,splunk, siem, incident-response, cyber-kill-chain, threat-intel, sysmon, suricata]
 description: "Investigating a website defacement in Splunk, from the first scan to the attacker's infrastructure, mapped to the Cyber Kill Chain"
 media_subpath: /assets/img/posts/thm-incident-handling-splunk/
 ---

@@ -1,8 +1,8 @@
 ---
 title: "THM: Checkmate"
 date: 2026-12-01 18:00:00 -0600
-categories: [Red Team, TryHackMe]
-tags: [Bruteforce, password cracking, hash cracking, offensive, SSH]
+categories: [Offensive]
+tags: [tryhackme,Bruteforce, password cracking, hash cracking, offensive, SSH]
 description: "Series of 5 levels or challenges practicing using hydra (mainly) to bruteforce login pages and SSH."
 media_subpath: /assets/img/posts/thm-checkmate/
 ---
